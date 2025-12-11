@@ -1,0 +1,52 @@
+<Salong>
+	<Tootaja nimi="Maria" salong="Juuksurisalong">
+		<Igapaev kuupaev="2025-12-11">
+			<Aeg aeg="09:00" klient="Anna Tamm" telefon="+37251234567" teenus="Juukseloikus" makstud="1" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Maria" salong="Juuksurisalong">
+		<Igapaev kuupaev="2025-12-11">
+			<Aeg aeg="10:30" klient="Oleg Kask" telefon="+37252345678" teenus="Varvimine" makstud="0" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Elena" salong="Juuksurisalong">
+		<Igapaev kuupaev="2025-12-12">
+			<Aeg aeg="11:00" klient="Mari Sild" telefon="+37253456789" teenus="Manikuur" makstud="1" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Irena" salong="Kosmeetikakabinet">
+		<Igapaev kuupaev="2025-12-12">
+			<Aeg aeg="13:15" klient="Svetlana Kuusk" telefon="+37254567890" teenus="Naohooldus" makstud="1" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Irena" salong="Kosmeetikakabinet">
+		<Igapaev kuupaev="2025-12-13">
+			<Aeg aeg="09:45" klient="Dmitri Saar" telefon="+37255678901" teenus="Naomassaaz" makstud="0" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Maria" salong="Juuksurisalong">
+		<Igapaev kuupaev="2025-12-13">
+			<Aeg aeg="14:00" klient="Aleksei Mets" telefon="+37256789012" teenus="Juukseloikus" makstud="1" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Irena" salong="Kosmeetikakabinet">
+		<Igapaev kuupaev="2025-12-14">
+			<Aeg aeg="10:15" klient="Liisa Pold" telefon="+37257890123" teenus="Meigiteenus" makstud="0" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Elena" salong="Juuksurisalong">
+		<Igapaev kuupaev="2025-12-14">
+			<Aeg aeg="12:30" klient="Kristi Lill" telefon="+37258901234" teenus="Pedikuur" makstud="1" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Maria" salong="Juuksurisalong">
+		<Igapaev kuupaev="2025-12-15">
+			<Aeg aeg="09:30" klient="Markus Rand" telefon="+37259012345" teenus="Juukseloikus" makstud="0" />
+		</Igapaev>
+	</Tootaja>
+	<Tootaja nimi="Irena" salong="Kosmeetikakabinet">
+		<Igapaev kuupaev="2025-12-15">
+			<Aeg aeg="15:00" klient="Kaisa Leht" telefon="+37250123456" teenus="Naohooldus" makstud="1" />
+		</Igapaev>
+	</Tootaja>
+</Salong>
